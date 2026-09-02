@@ -9,7 +9,7 @@
  ;; common
  '(default ((t (:foreground "#FFFFFF" :background "#000000"))))
  '(cursor ((t (:foreground "#0D0D0D" :background "#FFFFFF"))))
- '(region ((t (:foreground "#FFFFFF" :background "#000000"))))
+ '(region ((t (:foreground "#FFFFFF" :background "#303030"))))
  '(hl-line ((t (:background "#2A2A2A"))))
  '(minibuffer-prompt ((t (:foreground "#A0A0A0"))))
  '(link ((t (:foreground "#DFDFDF" :underline t))))
