@@ -1,0 +1,441 @@
+{
+    "palettes": [
+        {
+            "title": "cumulus",
+            "color_hash": "3828038779",
+            "source": {
+                "conversion_date": "0"
+            },
+
+            "color_space": {
+                "name": "sRGB",
+                "is_linear": false
+            },
+
+            "colors": [
+                {
+                    "name": "accent",
+                    "red": "3eeeeeef",
+                    "green": "3f3ababb",
+                    "blue": "3f73f3f4",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "selection",
+                    "red": "3e54d4d5",
+                    "green": "3ec8c8c9",
+                    "blue": "3f088889",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "selection_foreground",
+                    "red": "3f73f3f4",
+                    "green": "3f68e8e9",
+                    "blue": "3f55d5d6",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "muted",
+                    "red": "3f058586",
+                    "green": "3f21a1a2",
+                    "blue": "3f38b8b9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "hyprland_active_border",
+                    "red": "3f29a9aa",
+                    "green": "3f43c3c4",
+                    "blue": "3f58d8d9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "hyprland_inactive_border",
+                    "red": "3e808081",
+                    "green": "3eb2b2b3",
+                    "blue": "3edadadb",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "background",
+                    "red": "3e109091",
+                    "green": "3e78f8f9",
+                    "blue": "3ea2a2a3",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark_background",
+                    "red": "3e008081",
+                    "green": "3e5cdcdd",
+                    "blue": "3e909091",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "darker_background",
+                    "red": "3de0e0e1",
+                    "green": "3e3cbcbd",
+                    "blue": "3e78f8f9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "lighter_background",
+                    "red": "3e38b8b9",
+                    "green": "3e969697",
+                    "blue": "3ec2c2c3",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "foreground",
+                    "red": "3f6eeeef",
+                    "green": "3f62e2e3",
+                    "blue": "3f4ccccd",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark_foreground",
+                    "red": "3f49c9ca",
+                    "green": "3f42c2c3",
+                    "blue": "3f36b6b7",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "light_foreground",
+                    "red": "3f73f3f4",
+                    "green": "3f68e8e9",
+                    "blue": "3f55d5d6",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_foreground",
+                    "red": "3f7afafb",
+                    "green": "3f73f3f4",
+                    "blue": "3f66e6e7",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "red",
+                    "red": "3f800000",
+                    "green": "3f0e8e8f",
+                    "blue": "3ef8f8f9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "yellow",
+                    "red": "3f6bebec",
+                    "green": "3f4fcfd0",
+                    "blue": "3ee0e0e1",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "orange",
+                    "red": "3f7bfbfc",
+                    "green": "3f23a3a4",
+                    "blue": "3ebcbcbd",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "green",
+                    "red": "3f29a9aa",
+                    "green": "3f49c9ca",
+                    "blue": "3ee4e4e5",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "cyan",
+                    "red": "3f038384",
+                    "green": "3f45c5c6",
+                    "blue": "3f53d3d4",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "blue",
+                    "red": "3f068687",
+                    "green": "3f42c2c3",
+                    "blue": "3f800000",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "magenta",
+                    "red": "3f77f7f8",
+                    "green": "3f20a0a1",
+                    "blue": "3f53d3d4",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "brown",
+                    "red": "3f59d9da",
+                    "green": "3f21a1a2",
+                    "blue": "3ee6e6e7",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_red",
+                    "red": "3f800000",
+                    "green": "3f3dbdbe",
+                    "blue": "3f32b2b3",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_yellow",
+                    "red": "3f76f6f7",
+                    "green": "3f57d7d8",
+                    "blue": "3f0c8c8d",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_green",
+                    "red": "3f47c7c8",
+                    "green": "3f64e4e5",
+                    "blue": "3f1c9c9d",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_cyan",
+                    "red": "3f2aaaab",
+                    "green": "3f5ededf",
+                    "blue": "3f69e9ea",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_blue",
+                    "red": "3f3cbcbd",
+                    "green": "3f5cdcdd",
+                    "blue": "3f800000",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "bright_magenta",
+                    "red": "3f800000",
+                    "green": "3f48c8c9",
+                    "blue": "3f66e6e7",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark blue grey",
+                    "red": "3e048485",
+                    "green": "3e60e0e1",
+                    "blue": "3e949495",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue",
+                    "red": "3e1c9c9d",
+                    "green": "3e888889",
+                    "blue": "3eb2b2b3",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark blue grey 2",
+                    "red": "3e28a8a9",
+                    "green": "3e808081",
+                    "blue": "3e9e9e9f",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 2",
+                    "red": "3e38b8b9",
+                    "green": "3e909091",
+                    "blue": "3eb6b6b7",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 3",
+                    "red": "3e38b8b9",
+                    "green": "3e969697",
+                    "blue": "3ec4c4c5",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 4",
+                    "red": "3e38b8b9",
+                    "green": "3e989899",
+                    "blue": "3ebcbcbd",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 5",
+                    "red": "3e60e0e1",
+                    "green": "3e9a9a9b",
+                    "blue": "3ea8a8a9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 6",
+                    "red": "3e60e0e1",
+                    "green": "3e9c9c9d",
+                    "blue": "3ebababb",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark grey blue 7",
+                    "red": "3e68e8e9",
+                    "green": "3e8c8c8d",
+                    "blue": "3eaaaaab",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "dark green blue",
+                    "red": "3e8a8a8b",
+                    "green": "3ec2c2c3",
+                    "blue": "3eb2b2b3",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "cadet blue",
+                    "red": "3e969697",
+                    "green": "3ee6e6e7",
+                    "blue": "3f179798",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "gunmetal",
+                    "red": "3e989899",
+                    "green": "3eb6b6b7",
+                    "blue": "3eaeaeaf",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "slate",
+                    "red": "3e989899",
+                    "green": "3ebebebf",
+                    "blue": "3ed4d4d5",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "purplish grey",
+                    "red": "3eb6b6b7",
+                    "green": "3ea4a4a5",
+                    "blue": "3eb8b8b9",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "faded blue",
+                    "red": "3ed2d2d3",
+                    "green": "3f1a9a9b",
+                    "blue": "3f4bcbcc",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "blue/grey",
+                    "red": "3ee4e4e5",
+                    "green": "3f0d8d8e",
+                    "blue": "3f23a3a4",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "sky blue",
+                    "red": "3ee4e4e5",
+                    "green": "3f28a8a9",
+                    "blue": "3f5cdcdd",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "grey",
+                    "red": "3f09898a",
+                    "green": "3f109091",
+                    "blue": "3f0f8f90",
+                    "alpha": "3f800000"
+                },
+                {
+                    "name": "sand",
+                    "red": "3f6ceced",
+                    "green": "3f53d3d4",
+                    "blue": "3f028283",
+                    "alpha": "3f800000"
+                }
+            ],
+
+            "hints": {
+                "error": ["red", "bright_red"],
+                "warning": ["yellow"],
+                "normal": ["foreground"],
+                "success": ["green", "bright_green"],
+                "highlight": ["accent", "foreground", "orange"],
+                "urgent": ["red", "bright_red"],
+                "low priority": ["muted", "dark_foreground"],
+                "bold": ["blue", "bright_magenta"],
+                "background": ["background"],
+                "background highlight": ["lighter_background", "blue/grey", "slate", "dark_background"],
+                "focal point": ["foreground", "orange"],
+                "title": ["blue", "sky blue"],
+                "subtitle": ["foreground", "blue"],
+                "subsubtitle": ["blue"],
+                "todo": ["yellow"],
+                "fixme": ["bright_red"],
+                "sidebar": ["dark_background"],
+                "subtle": ["muted"],
+                "shadow": ["dark_background"],
+                "specular": ["bright_foreground", "foreground"],
+                "selection": ["bright_foreground", "selection"],
+                "comment": ["muted"],
+                "string": ["green"],
+                "keyword": ["bright_magenta"],
+                "variable": ["foreground", "bright_cyan", "cyan"],
+                "operator": ["bright_blue"],
+                "punctuation": ["grey", "foreground"],
+                "inactive": ["dark_foreground", "muted", "foreground"],
+                "function": ["blue"],
+                "method": ["blue"],
+                "preprocessor": ["bright_magenta"],
+                "type": ["bright_blue"],
+                "constant": ["bright_yellow", "orange"],
+                "link": ["blue", "cyan"],
+                "cursor": ["bright_foreground", "foreground"]
+            },
+
+            "gradients": {
+                "By Hue": [
+                    "bright_magenta",
+                    "magenta",
+                    "purplish grey",
+                    "dark grey blue 7",
+                    "bright_blue",
+                    "blue",
+                    "faded blue",
+                    "sky blue",
+                    "cadet blue",
+                    "accent",
+                    "muted",
+                    "blue/grey",
+                    "hyprland_active_border",
+                    "hyprland_inactive_border",
+                    "dark grey blue 3",
+                    "darker_background",
+                    "dark blue grey",
+                    "selection",
+                    "lighter_background",
+                    "dark_background",
+                    "background",
+                    "dark grey blue 2",
+                    "dark grey blue",
+                    "dark blue grey 2",
+                    "dark grey blue 6",
+                    "dark grey blue 4",
+                    "slate",
+                    "dark grey blue 5",
+                    "cyan",
+                    "bright_cyan",
+                    "grey",
+                    "gunmetal",
+                    "dark green blue",
+                    "bright_green",
+                    "green",
+                    "yellow",
+                    "sand",
+                    "bright_yellow",
+                    "bright_foreground",
+                    "foreground",
+                    "selection_foreground",
+                    "light_foreground",
+                    "dark_foreground",
+                    "brown",
+                    "orange",
+                    "bright_red",
+                    "red"
+                ]
+            },
+
+            "dither_pairs": {
+            }
+        }
+    ]
+}
