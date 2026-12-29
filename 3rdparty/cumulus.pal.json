@@ -354,7 +354,7 @@
                 "low priority": ["muted", "dark_foreground"],
                 "bold": ["blue", "bright_magenta"],
                 "background": ["background"],
-                "background highlight": ["lighter_background", "blue/grey", "slate", "dark_background"],
+                "background highlight": ["blue/grey", "slate"],
                 "focal point": ["foreground", "orange"],
                 "title": ["blue", "sky blue"],
                 "subtitle": ["foreground", "blue"],
